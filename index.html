@@ -1,0 +1,2405 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Encoder IT Limited</title>
+    <link
+      rel="shortcut icon"
+      href="assets/images/favicon.webp"
+      type="image/x-icon"
+    />
+
+    <link rel="stylesheet" href="./assets/css/output.css" />
+    <link rel="stylesheet" href="./assets/css/custom.css" />
+  </head>
+  <body>
+    <header
+      class="encoderItHeader w-full fixed top-0 left-0 right-0 z-40 transition-all [&.is-sticky]:backdrop-blur-[10px] [&.is-sticky]:shadow-[0_4px_30px_rgba(0,0,0,0.25)] duration-500"
+    >
+      <div class="container">
+        <div class="py-5 lg:py-6 flex justify-between items-center space-x-3">
+          <a
+            class="inline-block w-52.5 object-contain object-center"
+            href="index.html"
+          >
+            <img src="assets/images/encoderit_logo.webp" alt="encoderit_logo" />
+          </a>
+
+          <nav class="flex justify-between items-center">
+            <div
+              id="drawer-right-example"
+              class="bg-(--sidbar-menu-bg) fixed top-0 right-0 z-40 h-screen p-4 lg:p-0 overflow-y-auto transition-transform translate-x-full w-full sm:w-96 space-y-4 lg:space-y-0 flex flex-col lg:static lg:translate-none lg:transform-none lg:w-full lg:h-auto lg:bg-transparent transform-none"
+              tabindex="-1"
+              aria-labelledby="drawer-right-label"
+            >
+              <div
+                class="lg:hidden border-b border-(--color-border) pt-1.5 pb-5 flex items-center"
+              >
+                <a
+                  class="inline-block w-52.5 object-contain object-center"
+                  href="index.html"
+                >
+                  <img
+                    src="assets/images/encoderit_logo.webp"
+                    alt="encoderit_logo"
+                  />
+                </a>
+
+                <button
+                  type="button"
+                  data-drawer-hide="drawer-right-example"
+                  aria-controls="drawer-right-example"
+                  class="w-9 h-9 absolute top-50% end-2.5 flex items-center justify-center"
+                >
+                  <svg
+                    class="mobileMenu w-5 h-5"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 384 512"
+                  >
+                    <path
+                      d="M55.1 73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L147.2 256 9.9 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192.5 301.3 329.9 438.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.8 256 375.1 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192.5 210.7 55.1 73.4z"
+                    />
+                  </svg>
+
+                  <span class="sr-only">Close menu</span>
+                </button>
+              </div>
+
+              <div class="">
+                <div
+                  class="flex flex-col lg:flex-row lg:items-center text-base font-semibold leading-[160%] text-(--color-heading)"
+                >
+                  <a
+                    class="relative group inline-block px-3.5 py-1.5 hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                    href="index.html"
+                  >
+                    <div
+                      class="menu-hover-bg w-14 h-7 absolute left-3 lg:left-1/2 lg:-translate-x-1/2 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 duration-500 active-menu-bg"
+                    ></div>
+                    Home
+                  </a>
+
+                  <a
+                    class="relative group inline-block px-3.5 py-1.5 hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                    href="page-about-us.html"
+                  >
+                    <div
+                      class="menu-hover-bg w-14 h-7 absolute left-3 lg:left-1/2 lg:-translate-x-1/2 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 duration-500"
+                    ></div>
+                    About Us
+                  </a>
+                  <a
+                    class="relative group inline-block px-3.5 py-1.5 hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                    href="page-service.html"
+                  >
+                    <div
+                      class="menu-hover-bg w-14 h-7 absolute left-3 lg:left-1/2 lg:-translate-x-1/2 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 duration-500"
+                    ></div>
+                    Services
+                  </a>
+                  <a
+                    class="relative group inline-block px-3.5 py-1.5 hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                    href="page-gallery.html"
+                  >
+                    <div
+                      class="menu-hover-bg w-14 h-7 absolute left-3 lg:left-1/2 lg:-translate-x-1/2 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 duration-500"
+                    ></div>
+                    Gallery
+                  </a>
+                  <a
+                    class="relative group inline-block px-3.5 py-1.5 hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                    href="page-contact.html"
+                  >
+                    <div
+                      class="menu-hover-bg w-14 h-7 absolute left-3 lg:left-1/2 lg:-translate-x-1/2 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 duration-500"
+                    ></div>
+                    Contact Us
+                  </a>
+                  <a
+                    class="mt-4 lg:mt-0 lg:ml-3.5 px-3.5 py-1.5 border text-center text-(--header-btn-color) hover:text-(--color-text-hover) border-(--text-copyright) hover:border-(--color-text-hover) [&.active]:border-(--color-text-hover) [&.active]:text-(--color-text-hover) duration-500 uppercase"
+                    href="page-request-quote.html"
+                  >
+                    Get a quote
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="w-6 h-6 lg:hidden">
+              <button
+                class="cursor-pointer inline-flex items-center justify-center outline-none"
+                type="button"
+                data-drawer-target="drawer-right-example"
+                data-drawer-show="drawer-right-example"
+                data-drawer-placement="right"
+                aria-controls="drawer-right-example"
+              >
+                <svg
+                  class="mobileMenu w-6 h-6"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 512 512"
+                >
+                  <path
+                    d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM64 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L96 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"
+                  />
+                </svg>
+              </button>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="relative">
+      <button
+        id="themeToggle"
+        class="fixed top-28 right-5 md:right-10 z-50 w-10 h-10 cursor-pointer flex justify-center items-center bg-transparent hover:bg-[linear-gradient(90deg,#195A9D_5.29%,#9BDAFF_54.54%,#1FAAC8_100%)] border border-(--color-text-hover) rounded-full duration-600"
+      >
+        <!-- Dark Mode Icon -->
+        <img
+          class="dark-icon w-6 min-w-6 h-6 object-contain object-center slowRotate"
+          src="assets/images/dark_icon.svg"
+          alt=""
+        />
+
+        <!-- Light Mode Icon -->
+        <img
+          class="light-icon w-6 min-w-6 h-6 object-contain object-center hidden slowRotate"
+          src="assets/images/light_icon.svg"
+          alt=""
+        />
+      </button>
+
+      <section class="absolute inset-0 -z-2">
+        <div class="container h-full">
+          <div class="flex justify-between h-full">
+            <div class="w-px h-full bg-(--page-vertical-border)"></div>
+            <div class="w-px h-full bg-(--page-vertical-border)"></div>
+            <div class="w-px h-full bg-(--page-vertical-border)"></div>
+            <div class="w-px h-full bg-(--page-vertical-border)"></div>
+            <div class="w-px h-full bg-(--page-vertical-border)"></div>
+            <div class="w-px h-full bg-(--page-vertical-border)"></div>
+            <div class="w-px h-full bg-(--page-vertical-border)"></div>
+            <div class="w-px h-full bg-(--page-vertical-border)"></div>
+            <div class="w-px h-full bg-(--page-vertical-border)"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pt-23 lg:pt-36!">
+        <div class="lg:px-12.5 xl:px-20 max-w-360 mx-auto">
+          <div class="w-full lg:w-[94%] mx-auto">
+            <div class="relative lg:ml-8">
+              <div
+                class="hidden lg:block absolute -top-9 -right-13 2xl:-right-20 w-47.5 h-47.5 polygon-zoom"
+              >
+                <div
+                  class="w-full h-full bg-(image:--after-bg-slider) bg-no-repeat bg-contain bg-center"
+                ></div>
+              </div>
+
+              <div class="customSliderBanner w-full h-full relative">
+                <div
+                  class="sliderTrackBanner pb-8 lg:pb-0 flex transition-transform duration-700"
+                >
+                  <a
+                    href="page-website-and-mobbile-app-development.html"
+                    class="absolute inset-0 hidden slideBanner"
+                  >
+                    <div class="group relative overflow-hidden">
+                      <span
+                        class="pointer-events-none absolute inset-0 -left-3/4 block w-16 h-full bg-linear-to-r from-transparent to-white/20 skew-x-[-25deg] group-hover:animate-[shine_1.5s] z-20"
+                      ></span>
+
+                      <div
+                        class="lg:w-[77.6%] aspect-6/3 lg:aspect-7/4 overflow-hidden"
+                      >
+                        <img
+                          class="w-full h-full bg-cover bg-center"
+                          src="assets/images/slider-1-new.webp"
+                          alt=""
+                        />
+                      </div>
+                      <div
+                        class="hidden lg:flex flex-col justify-between absolute top-1/2 -translate-y-1/2 right-0 w-81 min-h-66 lg:min-h-75 xl:min-h-92.5 p-7.5 font-bold leading-[120%] bg-(--about-info-bg) z-10"
+                      >
+                        <!-- <div
+                          class="absolute top-11 left-0 w-44.25 h-44.25 -z-10"
+                        >
+                          <div
+                            class="w-full h-full bg-(image:--polygon-bg-img) bg-no-repeat bg-contain bg-center"
+                          ></div>
+                        </div> -->
+                        <div
+                          class="absolute top-11 left-0 w-44.25 h-44.25 -z-10 polygon-zoom"
+                        >
+                          <div
+                            class="w-full h-full bg-(image:--polygon-bg-img) bg-no-repeat bg-contain bg-center"
+                          ></div>
+                        </div>
+
+                        <span
+                          class="text-sm text-(--color-text-hover) uppercase"
+                        >
+                          Take in Touch
+                        </span>
+
+                        <div>
+                          <h2
+                            class="mt-3.5 mb-5 xl:mb-11 text-[22px] leading-[130%] text-(--color-heading)"
+                          >
+                            Web, Mobile and Desktop Software Development – Hire
+                            From us
+                          </h2>
+
+                          <div class="flex items-center space-x-2">
+                            <p
+                              class="text-[13px] font-medium text-(--color-text-hover) hover:text-[#0a64b0] whitespace-nowrap duration-500 uppercase"
+                            >
+                              View Details
+                            </p>
+                            <span
+                              class="flex-1 h-px bg-(--color-text-hover)"
+                            ></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <a
+                    href="page-seo-services.html"
+                    class="absolute inset-0 hidden slideBanner"
+                  >
+                    <div class="group relative overflow-hidden">
+                      <span
+                        class="pointer-events-none absolute inset-0 -left-3/4 block w-16 h-full bg-linear-to-r from-transparent to-white/20 skew-x-[-25deg] group-hover:animate-[shine_1.5s] z-20"
+                      ></span>
+                      <div
+                        class="lg:w-[77.6%] aspect-6/3 lg:aspect-7/4 overflow-hidden"
+                      >
+                        <img
+                          class="w-full h-full bg-cover bg-center"
+                          src="assets/images/slider-2-new.webp"
+                          alt=""
+                        />
+                      </div>
+                      <div
+                        class="hidden lg:flex flex-col justify-between absolute top-1/2 -translate-y-1/2 right-0 w-81 min-h-66 lg:min-h-75 xl:min-h-92.5 p-7.5 font-bold leading-[120%] bg-(--about-info-bg) z-10"
+                      >
+                        <div
+                          class="absolute top-11 left-0 w-44.25 h-44.25 -z-10 polygon-zoom"
+                        >
+                          <div
+                            class="w-full h-full bg-(image:--polygon-bg-img) bg-no-repeat bg-contain bg-center"
+                          ></div>
+                        </div>
+
+                        <span
+                          class="text-sm text-(--color-text-hover) uppercase"
+                        >
+                          Take in Touch
+                        </span>
+
+                        <div>
+                          <h2
+                            class="mt-3.5 mb-5 xl:mb-11 text-[22px] leading-[130%] text-(--color-heading)"
+                          >
+                            After Website Development, SEO Is Mandatory To Grow
+                            Your business.
+                          </h2>
+
+                          <div class="flex items-center space-x-2">
+                            <p
+                              class="text-[13px] font-medium text-(--color-text-hover) hover:text-[#0a64b0] whitespace-nowrap duration-500 uppercase"
+                            >
+                              View Details
+                            </p>
+                            <span
+                              class="flex-1 h-px bg-(--color-text-hover)"
+                            ></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+
+                  <a
+                    href="page-ux-and-ui-design.html"
+                    class="absolute inset-0 hidden slideBanner"
+                  >
+                    <div class="group relative overflow-hidden">
+                      <span
+                        class="pointer-events-none absolute inset-0 -left-3/4 block w-16 h-full bg-linear-to-r from-transparent to-white/20 skew-x-[-25deg] group-hover:animate-[shine_1.5s] z-20"
+                      ></span>
+                      <div
+                        class="lg:w-[77.6%] aspect-6/3 lg:aspect-7/4 overflow-hidden"
+                      >
+                        <img
+                          class="w-full h-full bg-cover bg-center"
+                          src="assets/images/slider-3-new.webp"
+                          alt=""
+                        />
+                      </div>
+                      <div
+                        class="hidden lg:flex flex-col justify-between absolute top-1/2 -translate-y-1/2 right-0 w-81 min-h-66 lg:min-h-75 xl:min-h-92.5 p-7.5 font-bold leading-[120%] bg-(--about-info-bg) z-10"
+                      >
+                        <div
+                          class="absolute top-11 left-0 w-44.25 h-44.25 -z-10 polygon-zoom"
+                        >
+                          <div
+                            class="w-full h-full bg-(image:--polygon-bg-img) bg-no-repeat bg-contain bg-center"
+                          ></div>
+                        </div>
+
+                        <span
+                          class="text-sm text-(--color-text-hover) uppercase"
+                        >
+                          Take in Touch
+                        </span>
+
+                        <div>
+                          <h2
+                            class="mt-3.5 mb-5 xl:mb-11 text-[22px] leading-[130%] text-(--color-heading)"
+                          >
+                            UI/UX Is The Starting Point. Good UI/UX Contributes
+                            A Lot For A Successful Software.
+                          </h2>
+
+                          <div class="flex items-center space-x-2">
+                            <p
+                              class="text-[13px] font-medium text-(--color-text-hover) hover:text-[#0a64b0] whitespace-nowrap duration-500 uppercase"
+                            >
+                              View Details
+                            </p>
+                            <span
+                              class="flex-1 h-px bg-(--color-text-hover)"
+                            ></span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div
+                class="hidden absolute right-0 bottom-0 lg:flex space-x-2 z-10"
+              >
+                <div class="relative">
+                  <button
+                    class="slider-prev group relative w-14 h-14 overflow-hidden bg-transparent border-0 cursor-pointer outline-none"
+                  >
+                    <span
+                      class="pointer-events-none absolute inset-1.75 rounded-full transition-all duration-500 group-hover:scale-75 group-hover:opacity-0"
+                    ></span>
+
+                    <span
+                      class="pointer-events-none absolute inset-1.75 rounded-full border-2 border-(--color-text-hover) scale-125 opacity-0 transition-all duration-500 group-hover:scale-100 group-hover:opacity-100"
+                    ></span>
+
+                    <span
+                      class="absolute top-0 left-0 flex transition-transform duration-400 group-hover:-translate-x-17.25 group-focus:-translate-x-17.25"
+                    >
+                      <span class="w-5 h-5 mt-4.5 mr-4.5 ml-4.5">
+                        <svg
+                          viewBox="0 0 24 24"
+                          class="w-full h-full mobileMenu"
+                        >
+                          <path
+                            d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"
+                          />
+                        </svg>
+                      </span>
+
+                      <span class="w-5 h-5 mt-4.5 mr-4.5 ml-7.5">
+                        <svg
+                          viewBox="0 0 24 24"
+                          class="w-full h-full pacificBlue"
+                        >
+                          <path
+                            d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"
+                          />
+                        </svg>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="relative">
+                  <button
+                    class="slider-next group relative w-14 h-14 overflow-hidden bg-transparent border-0 cursor-pointer outline-none"
+                  >
+                    <span
+                      class="pointer-events-none absolute inset-1.75 rounded-full transition-all duration-500 group-hover:scale-75 group-hover:opacity-0"
+                    ></span>
+
+                    <span
+                      class="pointer-events-none absolute inset-1.75 rounded-full border-2 border-(--color-text-hover) scale-125 opacity-0 transition-all duration-500 group-hover:scale-100 group-hover:opacity-100"
+                    ></span>
+
+                    <span
+                      class="absolute top-0 left-0 flex -translate-x-17.25 transition-transform duration-400 ease-in-out group-hover:translate-x-0 group-focus:translate-x-0"
+                    >
+                      <span class="w-5 h-5 mt-4.5 mr-4.5 ml-4.5">
+                        <svg
+                          viewBox="0 0 24 24"
+                          class="w-full h-full pacificBlue rotate-180"
+                        >
+                          <path
+                            d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"
+                          />
+                        </svg>
+                      </span>
+
+                      <span class="w-5 h-5 mt-4.5 mr-4.5 ml-7.5">
+                        <svg
+                          viewBox="0 0 24 24"
+                          class="w-full h-full mobileMenu rotate-180"
+                        >
+                          <path
+                            d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"
+                          />
+                        </svg>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <div
+                class="absolute lg:top-1/2 lg:-translate-y-1/2 lg:-left-8 flex flex-row lg:flex-col lg:space-y-8 space-x-6 bottom-0 lg:bottom-auto lg:space-x-0 left-1/2 -translate-x-1/2"
+              >
+                <button
+                  class="w-2.5 h-2.5 active:bg-(--color-text-hover) border border-(--color-text-hover) cursor-pointer rounded-full"
+                ></button>
+                <button
+                  class="w-2.5 h-2.5 active:bg-(--color-text-hover) border border-(--color-text-hover) cursor-pointer rounded-full"
+                ></button>
+                <button
+                  class="w-2.5 h-2.5 active:bg-(--color-text-hover) border border-(--color-text-hover) cursor-pointer rounded-full"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-8 lg:py-25 pb-24! sm:pb-30!">
+        <div class="container">
+          <div class="relative">
+            <div
+              class="absolute -top-12 lg:-top-18 -left-5 lg:-left-10 w-25 lg:w-35 h-25 lg:h-35 -z-2 polygon-zoom"
+            >
+              <div
+                class="w-full h-full bg-(image:--daily-s-ab-i_img) bg-no-repeat bg-contain bg-center"
+              ></div>
+            </div>
+            <div class="-m-2.5">
+              <div class="flex flex-wrap justify-center">
+                <a
+                  href="#"
+                  class="group w-[calc(100%-20px)] sm:w-[calc(50%-20px)] lg:w-[calc(33.3333%-20px)] m-2.5 inline-block bg-(--about-info-bg) transform transition-all duration-500 ease-out hover:transform-[perspective(999px)_rotateX(7deg)_translate3d(0,-4px,5px)]"
+                >
+                  <div
+                    class="p-9 lg:px-12 leading-[120%] font-normal space-y-5"
+                  >
+                    <h2
+                      class="text-(--color-heading) text-xl lg:text-[22px] font-bold"
+                    >
+                      SaaS Development and Maintenance
+                    </h2>
+                    <p class="text-(--color-primary) text-sm leading-[160%]">
+                      We take pride in our proficient team of developers
+                      specializing in SaaS development. Our expertise spans a
+                      wide range of technologies, including Node.js, Laravel,
+                      React.js, Vue.js, MySQL, MongoDB, Flutter, React Native,
+                      and more.
+                    </p>
+                  </div>
+                </a>
+                <a
+                  href="#"
+                  class="group w-[calc(100%-20px)] sm:w-[calc(50%-20px)] lg:w-[calc(33.3333%-20px)] m-2.5 inline-block bg-(--about-info-bg) transform transition-all duration-500 ease-out hover:transform-[perspective(999px)_rotateX(7deg)_translate3d(0,-4px,5px)]"
+                >
+                  <div
+                    class="p-9 lg:px-12 leading-[120%] font-normal space-y-5"
+                  >
+                    <h2
+                      class="text-(--color-heading) text-xl lg:text-[22px] font-bold"
+                    >
+                      Website design and development
+                    </h2>
+                    <p class="text-(--color-primary) text-sm leading-[160%]">
+                      We specialize in website design and development, offering
+                      services that encompass both custom-built solutions and
+                      CMS-based (WordPress, Shopify, Opencart etc) development.
+                    </p>
+                  </div>
+                </a>
+                <a
+                  href="#"
+                  class="group w-[calc(100%-20px)] sm:w-[calc(50%-20px)] lg:w-[calc(33.3333%-20px)] m-2.5 inline-block bg-(--about-info-bg) transform transition-all duration-500 ease-out hover:transform-[perspective(999px)_rotateX(7deg)_translate3d(0,-4px,5px)]"
+                >
+                  <div
+                    class="p-9 lg:px-12 leading-[120%] font-normal space-y-5"
+                  >
+                    <h2
+                      class="text-(--color-heading) text-xl lg:text-[22px] font-bold"
+                    >
+                      Custom WordPress Development
+                    </h2>
+                    <p class="text-(--color-primary) text-sm leading-[160%]">
+                      We have developed over 50 custom themes and 20 custom
+                      plugins. We offer a wide range of custom WordPress
+                      development services tailored to meet our clients' unique
+                      requirements.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-(--about-info-bg) pb-12 md:pb-20">
+        <div class="relative">
+          <div
+            class="absolute top-0 left-0 w-[20%] h-17 xl:h-14.5 bg-(--color-bg) z-6"
+          ></div>
+
+          <div class="container">
+            <div class="relative z-2">
+              <div
+                class="absolute -top-19 -left-4 xl:left-0 w-[70%] md:w-[30%] h-46 bg-(--color-bg) z-5 rounded-br-[52px] rounded-tl-[100%] rotate-[15.58deg]"
+              ></div>
+              <h1
+                class="absolute z-5 lg:-z-1 -top-16 sm:-top-20 md:-top-25 lg:-top-30 left-1/2 md:left-[29%] -translate-x-1/2 md:translate-0 text-[50px] sm:text-[76px] md:text-[100px] lg:text-[160px] xl:text-[224px] fontHeader font-bold leading-[120%] uppercase tracking-[0.045em] text-transparent [-webkit-text-fill-color:var(--stroke-font-color)] [-webkit-text-stroke:var(--about-text-stroke-color)]"
+              >
+                About
+              </h1>
+
+              <div
+                class="flex flex-col md:flex-row space-x-6.5 lg:space-x-11.5"
+              >
+                <div class="w-full md:w-[38.8%]">
+                  <img
+                    class="w-full h-full bg-no-repeat object-cover bg-center"
+                    src="assets/images/about-us-1.webp"
+                    alt="about-us"
+                  />
+                </div>
+
+                <div class="w-full md:w-[61.2%] mt-6.5 lg:mt-11.5 space-y-5">
+                  <h2
+                    class="mb-6 text-4xl md:text-5xl xl:text-6xl text-(--color-heading) font-bold leading-[120%] uppercase"
+                  >
+                    <span class="linear_g"> About </span>
+                    Encoder IT Limited
+                  </h2>
+
+                  <div
+                    class="text-(--color-primary) text-sm leading-[160%] space-y-4"
+                  >
+                    <p>
+                      In creating the best website development and software
+                      company in Bangladesh, a milestone has been achieved.
+                      Encoder IT Limited is one of the best software companies
+                      in Bangladesh.
+                    </p>
+
+                    <p>
+                      The Encoder IT team has been booming the digital
+                      marketplace for more than 10 years. We create innovative
+                      web designs and develop websites all around the world.
+                      Encoder IT Limited is an offshore software development
+                      company. We make your ideas into reality.
+                    </p>
+                  </div>
+
+                  <div class="-m-2.5">
+                    <div class="flex flex-wrap justify-between">
+                      <a
+                        href="#"
+                        class="group w-[calc(100%-20px)] sm:w-[calc(50%-20px)] m-2.5 inline-block border border-(--color-border-about) hover:border-(--color-text-hover) duration-500"
+                      >
+                        <div class="flex items-center h-15">
+                          <div
+                            class="px-4 py-4 border-r border-(--color-border-about) group-hover:border-(--color-text-hover) duration-500"
+                          >
+                            <div
+                              class="w-7 min-w-7 h-7 bg-(image:--about-card-icon) filter group-hover:filter-[invert(46%)_sepia(92%)_saturate(370%)_hue-rotate(145deg)] bg-no-repeat bg-contain bg-center duration-300"
+                            ></div>
+                          </div>
+                          <p
+                            class="px-2.5 text-base xl:text-[19px] text-(--card-head-color) leading-[120%] font-bold group-hover:text-(--color-text-hover) duration-500"
+                          >
+                            Website Design & Development
+                          </p>
+                        </div>
+                      </a>
+
+                      <a
+                        href="page-website-and-mobbile-app-development.html"
+                        class="group w-[calc(100%-20px)] sm:w-[calc(50%-20px)] m-2.5 inline-block border border-(--color-border-about) hover:border-(--color-text-hover) duration-500"
+                      >
+                        <div class="flex items-center h-15">
+                          <div
+                            class="px-4 py-4 border-r border-(--color-border-about) group-hover:border-(--color-text-hover) duration-500"
+                          >
+                            <div
+                              class="w-7 min-w-7 h-7 bg-(image:--about-card-icon) filter group-hover:filter-[invert(46%)_sepia(92%)_saturate(370%)_hue-rotate(145deg)] bg-no-repeat bg-contain bg-center duration-300"
+                            ></div>
+                          </div>
+                          <p
+                            class="px-2.5 text-base xl:text-[19px] text-(--card-head-color) leading-[120%] font-bold group-hover:text-(--color-text-hover) duration-500"
+                          >
+                            Mobile App Development
+                          </p>
+                        </div>
+                      </a>
+
+                      <a
+                        href="#"
+                        class="group w-[calc(100%-20px)] sm:w-[calc(50%-20px)] m-2.5 inline-block border border-(--color-border-about) hover:border-(--color-text-hover) duration-500"
+                      >
+                        <div class="flex items-center h-15">
+                          <div
+                            class="px-4 py-4 border-r border-(--color-border-about) group-hover:border-(--color-text-hover) duration-500"
+                          >
+                            <div
+                              class="w-7 min-w-7 h-7 bg-(image:--about-card-icon) filter group-hover:filter-[invert(46%)_sepia(92%)_saturate(370%)_hue-rotate(145deg)] bg-no-repeat bg-contain bg-center duration-300"
+                            ></div>
+                          </div>
+                          <p
+                            class="px-2.5 text-base xl:text-[19px] text-(--card-head-color) leading-[120%] font-bold group-hover:text-(--color-text-hover) duration-500"
+                          >
+                            Custom WordPress Development
+                          </p>
+                        </div>
+                      </a>
+
+                      <a
+                        href="#"
+                        class="group w-[calc(100%-20px)] sm:w-[calc(50%-20px)] m-2.5 inline-block border border-(--color-border-about) hover:border-(--color-text-hover) duration-500"
+                      >
+                        <div class="flex items-center h-15">
+                          <div
+                            class="px-4 py-4 border-r border-(--color-border-about) group-hover:border-(--color-text-hover) duration-500"
+                          >
+                            <div
+                              class="w-7 min-w-7 h-7 bg-(image:--about-card-icon) filter group-hover:filter-[invert(46%)_sepia(92%)_saturate(370%)_hue-rotate(145deg)] bg-no-repeat bg-contain bg-center duration-300"
+                            ></div>
+                          </div>
+                          <p
+                            class="px-2.5 text-base xl:text-[19px] text-(--card-head-color) leading-[120%] font-bold group-hover:text-(--color-text-hover) duration-500"
+                          >
+                            Ecommerce Development
+                          </p>
+                        </div>
+                      </a>
+
+                      <a
+                        href="page-ux-and-ui-design.html"
+                        class="group w-[calc(100%-20px)] sm:w-[calc(50%-20px)] m-2.5 inline-block border border-(--color-border-about) hover:border-(--color-text-hover) duration-500"
+                      >
+                        <div class="flex items-center h-15">
+                          <div
+                            class="px-4 py-4 border-r border-(--color-border-about) group-hover:border-(--color-text-hover) duration-500"
+                          >
+                            <div
+                              class="w-7 min-w-7 h-7 bg-(image:--about-card-icon) filter group-hover:filter-[invert(46%)_sepia(92%)_saturate(370%)_hue-rotate(145deg)] bg-no-repeat bg-contain bg-center duration-300"
+                            ></div>
+                          </div>
+                          <p
+                            class="px-2.5 text-base xl:text-[19px] text-(--card-head-color) leading-[120%] font-bold group-hover:text-(--color-text-hover) duration-500"
+                          >
+                            UI and UX Designing
+                          </p>
+                        </div>
+                      </a>
+
+                      <a
+                        href="page-seo-services.html"
+                        class="group w-[calc(100%-20px)] sm:w-[calc(50%-20px)] m-2.5 inline-block border border-(--color-border-about) hover:border-(--color-text-hover) duration-500"
+                      >
+                        <div class="flex items-center h-15">
+                          <div
+                            class="px-4 py-4 border-r border-(--color-border-about) group-hover:border-(--color-text-hover) duration-500"
+                          >
+                            <div
+                              class="w-7 min-w-7 h-7 bg-(image:--about-card-icon) filter group-hover:filter-[invert(46%)_sepia(92%)_saturate(370%)_hue-rotate(145deg)] bg-no-repeat bg-contain bg-center duration-300"
+                            ></div>
+                          </div>
+                          <p
+                            class="px-2.5 text-base xl:text-[19px] text-(--card-head-color) leading-[120%] font-bold group-hover:text-(--color-text-hover) duration-500"
+                          >
+                            SEO Services
+                          </p>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+
+                  <a
+                    href="page-about-us.html"
+                    class="mt-5 inline-block text-lg text-(--color-text-hover) hover:text-[#0a64b0] font-normal leading-[100%] underline duration-500"
+                    >More About Us</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sectionPadding pt-10! bg-(--service-section-bg)">
+        <div class="container">
+          <div class="space-y-20 lg:space-y-10">
+            <div class="relative">
+              <h2
+                class="text-center text-[50px] sm:text-[76px] md:text-[100px] lg:text-[140px] xl:text-[189px] fontHeader font-bold leading-[100%] uppercase tracking-[0.045em] text-transparent [-webkit-text-fill-color:var(--stroke-font-color)] [-webkit-text-stroke:var(--about-text-stroke-color)]"
+              >
+                SERVICES
+              </h2>
+              <h3
+                class="w-full absolute top-13 sm:top-20 md:top-23 lg:top-28 left-1/2 -translate-x-1/2 text-center text-3xl md:text-4xl xl:text-[42px] text-(--color-heading) font-bold leading-[120%] uppercase whitespace-nowrap"
+              >
+                <span class="linear_g"> OUR </span>
+                SERVICES
+              </h3>
+              <div
+                class="absolute top-4 sm:top-6 md:top-10 lg:top-15 left-1/2 -translate-x-1/2 w-4 sm:w-6 lg:w-8 h-4 sm:h-6 lg:h-8 border border-(--border-after) rounded-full"
+              ></div>
+              <div
+                class="absolute top-6 sm:top-9 md:top-13 lg:top-19 left-1/2 -translate-x-1/2 w-10 sm:w-12 md:w-16 lg:w-25 h-px bg-(--border-after) clock-rotate"
+              ></div>
+            </div>
+
+            <div class="-m-5 -my-6 lg:-m-6 lg:-my-8">
+              <div class="flex flex-wrap">
+                <div
+                  class="group w-[calc(100%-40px)] sm:w-[calc(50%-40px)] m-5 my-6 lg:w-[calc(33.3333%-48px)] lg:m-6 lg:my-8 space-y-6"
+                >
+                  <img
+                    class="w-15 min-w-15 h-15 object-contain object-center transition-transform duration-500 ease-out group-hover:-translate-y-2"
+                    src="assets/images/service_icon_1.svg"
+                    alt="service_icon_1"
+                  />
+
+                  <div class="space-y-5 leading-[120%]">
+                    <h3
+                      class="text-[17px] md:text-lg xl:text-[21px] text-(--color-heading) font-bold uppercase"
+                    >
+                      Web Design and Development
+                    </h3>
+                    <p
+                      class="text-[15px] lg:text-base text-(--color-primary) leading-[190%] font-normal text-justify"
+                    >
+                      We specialize in website design and development, offering
+                      services that encompass both custom-built solutions and
+                      CMS-based (WordPress, Shopify, Opencart etc) development.
+                    </p>
+
+                    <div>
+                      <a
+                        href="#"
+                        class="relative text-[13px] text-(--color-text-hover) font-medium hover:text-(--color-primary-hover) duration-500 uppercase"
+                      >
+                        <div
+                          class="absolute top-[50%] left-[110%] w-[180%] h-px bg-(--border-after)"
+                        ></div>
+                        View Details
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="group w-[calc(100%-40px)] sm:w-[calc(50%-40px)] m-5 my-6 lg:w-[calc(33.3333%-48px)] lg:m-6 lg:my-8 space-y-6"
+                >
+                  <img
+                    class="w-15 min-w-15 h-15 object-contain object-center transition-transform duration-500 ease-out group-hover:-translate-y-2"
+                    src="assets/images/service_icon2.svg"
+                    alt="service_icon_1"
+                  />
+
+                  <div class="space-y-5 leading-[120%]">
+                    <h3
+                      class="text-[17px] md:text-lg xl:text-[21px] text-(--color-heading) font-bold uppercase"
+                    >
+                      Web App Development
+                    </h3>
+                    <p
+                      class="text-[15px] lg:text-base text-(--color-primary) leading-[190%] font-normal text-justify"
+                    >
+                      We take pride in our proficient team of developers who
+                      specialize in web app development. Our expertise spans
+                      across a range of technologies including Node.js, Laravel,
+                      React.js, Vue.js, MySQL, MongoDB, and more.
+                    </p>
+
+                    <div>
+                      <a
+                        href="#"
+                        class="relative text-[13px] text-(--color-text-hover) font-medium hover:text-(--color-primary-hover) duration-500 uppercase"
+                      >
+                        <div
+                          class="absolute top-[50%] left-[110%] w-[180%] h-px bg-(--border-after)"
+                        ></div>
+                        View Details
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="group w-[calc(100%-40px)] sm:w-[calc(50%-40px)] m-5 my-6 lg:w-[calc(33.3333%-48px)] lg:m-6 lg:my-8 space-y-6"
+                >
+                  <img
+                    class="w-15 min-w-15 h-15 object-contain object-center transition-transform duration-500 ease-out group-hover:-translate-y-2"
+                    src="assets/images/service_icon3.svg"
+                    alt="service_icon_1"
+                  />
+
+                  <div class="space-y-5 leading-[120%]">
+                    <h3
+                      class="text-[17px] md:text-lg xl:text-[21px] text-(--color-heading) font-bold uppercase"
+                    >
+                      Mobile App Development
+                    </h3>
+                    <p
+                      class="text-[15px] lg:text-base text-(--color-primary) leading-[190%] font-normal text-justify"
+                    >
+                      Encoder IT Limited is also proficient in mobile app
+                      development, utilizing cutting-edge technologies such as
+                      React Native and Flutter to create seamless and
+                      user-friendly apps.
+                    </p>
+
+                    <div>
+                      <a
+                        href="#"
+                        class="relative text-[13px] text-(--color-text-hover) font-medium hover:text-(--color-primary-hover) duration-500 uppercase"
+                      >
+                        <div
+                          class="absolute top-[50%] left-[110%] w-[180%] h-px bg-(--border-after)"
+                        ></div>
+                        View Details
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="group w-[calc(100%-40px)] sm:w-[calc(50%-40px)] m-5 my-6 lg:w-[calc(33.3333%-48px)] lg:m-6 lg:my-8 space-y-6"
+                >
+                  <img
+                    class="w-15 min-w-15 h-15 object-contain object-center transition-transform duration-500 ease-out group-hover:-translate-y-2"
+                    src="assets/images/service_icon4.svg"
+                    alt="service_icon_1"
+                  />
+
+                  <div class="space-y-5 leading-[120%]">
+                    <h3
+                      class="text-[17px] md:text-lg xl:text-[21px] text-(--color-heading) font-bold uppercase"
+                    >
+                      Hire From Us
+                    </h3>
+                    <p
+                      class="text-[15px] lg:text-base text-(--color-primary) leading-[190%] font-normal text-justify"
+                    >
+                      Clients have the flexibility to engage our skilled
+                      software engineers across various fields on both a monthly
+                      and hourly basis, offering ease and convenience in
+                      choosing the most suitable engagement model for their
+                      specific needs.
+                    </p>
+
+                    <div>
+                      <a
+                        href="#"
+                        class="relative text-[13px] text-(--color-text-hover) font-medium hover:text-(--color-primary-hover) duration-500 uppercase"
+                      >
+                        <div
+                          class="absolute top-[50%] left-[110%] w-[180%] h-px bg-(--border-after)"
+                        ></div>
+                        View Details
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="group w-[calc(100%-40px)] sm:w-[calc(50%-40px)] m-5 my-6 lg:w-[calc(33.3333%-48px)] lg:m-6 lg:my-8 space-y-6"
+                >
+                  <img
+                    class="w-15 min-w-15 h-15 object-contain object-center transition-transform duration-500 ease-out group-hover:-translate-y-2"
+                    src="assets/images/service_icon5.svg"
+                    alt="service_icon_1"
+                  />
+
+                  <div class="space-y-5 leading-[120%]">
+                    <h3
+                      class="text-[17px] md:text-lg xl:text-[21px] text-(--color-heading) font-bold uppercase"
+                    >
+                      UI/UX Development
+                    </h3>
+                    <p
+                      class="text-[15px] lg:text-base text-(--color-primary) leading-[190%] font-normal text-justify"
+                    >
+                      In addition to our comprehensive range of services, we
+                      offer the expertise of our talented UI/UX designers who
+                      can create visually appealing and intuitive user
+                      interfaces for your projects.
+                    </p>
+
+                    <div>
+                      <a
+                        href="#"
+                        class="relative text-[13px] text-(--color-text-hover) font-medium hover:text-(--color-primary-hover) duration-500 uppercase"
+                      >
+                        <div
+                          class="absolute top-[50%] left-[110%] w-[180%] h-px bg-(--border-after)"
+                        ></div>
+                        View Details
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="group w-[calc(100%-40px)] sm:w-[calc(50%-40px)] m-5 my-6 lg:w-[calc(33.3333%-48px)] lg:m-6 lg:my-8 space-y-6"
+                >
+                  <img
+                    class="w-15 min-w-15 h-15 object-contain object-center transition-transform duration-500 ease-out group-hover:-translate-y-2"
+                    src="assets/images/service_icon6.svg"
+                    alt="service_icon_1"
+                  />
+
+                  <div class="space-y-5 leading-[120%]">
+                    <h3
+                      class="text-[17px] md:text-lg xl:text-[21px] text-(--color-heading) font-bold uppercase"
+                    >
+                      SEO Services
+                    </h3>
+                    <p
+                      class="text-[15px] lg:text-base text-(--color-primary) leading-[190%] font-normal text-justify"
+                    >
+                      I would like to emphasize that we also offer SEO services
+                      to help enhance the online visibility and ranking of your
+                      website, ensuring that you reach your target audience
+                      effectively.
+                    </p>
+
+                    <div>
+                      <a
+                        href="#"
+                        class="relative text-[13px] text-(--color-text-hover) font-medium hover:text-(--color-primary-hover) duration-500 uppercase"
+                      >
+                        <div
+                          class="absolute top-[50%] left-[110%] w-[180%] h-px bg-(--border-after)"
+                        ></div>
+                        View Details
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="relative sectionPadding bg-no-repeat bg-cover bg-center object-cover object-center z-2"
+        style="background-image: url(assets/images/polygon_bg_img.webp)"
+      >
+        <!-- Overlay -->
+        <div class="absolute top-0 left-0 inset-0 bg-black/80 -z-2"></div>
+        <div class="container">
+          <div class="-m-4">
+            <div class="flex flex-wrap space-x-5">
+              <div
+                class="w-[calc(50%-32px)] md:w-[calc(25%-32px)] m-4 flex flex-col lg:flex-row items-center lg:space-x-4 xl:space-x-6 space-y-3 lg:space-y-0"
+              >
+                <img
+                  class="w-10 min-w-10 h-10 object-contain object-center"
+                  src="assets/images/counter_icon1.svg"
+                  alt="counter_icon1"
+                />
+                <div class="text-center lg:text-start space-y-1 lg:space-y-0">
+                  <h4
+                    class="text-white text-3xl md:text-4xl lg:text-[44px] leading-[120%] font-bold"
+                  >
+                    <span class="counterNumber" data-target="150">0</span>+
+                  </h4>
+                  <p
+                    class="text-sm lg:text-[17px] text-white leading-[120%] font-semibold uppercase"
+                  >
+                    CLIENT SERVED
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="w-[calc(50%-32px)] md:w-[calc(25%-32px)] m-4 flex flex-col lg:flex-row items-center lg:space-x-4 xl:space-x-6 space-y-3 lg:space-y-0"
+              >
+                <img
+                  class="w-10 min-w-10 h-10 object-contain object-center"
+                  src="assets/images/counter_icon2.svg"
+                  alt="counter_icon1"
+                />
+                <div class="text-center lg:text-start space-y-1 lg:space-y-0">
+                  <h4
+                    class="text-white text-3xl md:text-4xl lg:text-[44px] leading-[120%] font-bold"
+                  >
+                    <span class="counterNumber" data-target="400">0</span>+
+                  </h4>
+                  <p
+                    class="text-sm lg:text-[17px] text-white leading-[120%] font-semibold uppercase"
+                  >
+                    PROJECT COMPLETED
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="w-[calc(50%-32px)] md:w-[calc(25%-32px)] m-4 flex flex-col lg:flex-row items-center lg:space-x-4 xl:space-x-6 space-y-3 lg:space-y-0"
+              >
+                <img
+                  class="w-10 min-w-10 h-10 object-contain object-center"
+                  src="assets/images/counter_icon3.svg"
+                  alt="counter_icon1"
+                />
+                <div class="text-center lg:text-start space-y-1 lg:space-y-0">
+                  <h4
+                    class="text-white text-3xl md:text-4xl lg:text-[44px] leading-[120%] font-bold"
+                  >
+                    <span class="counterNumber" data-target="100">0</span>+
+                  </h4>
+                  <p
+                    class="text-sm lg:text-[17px] text-white leading-[120%] font-semibold uppercase"
+                  >
+                    COMPLETION RATE
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="w-[calc(50%-32px)] md:w-[calc(25%-32px)] m-4 flex flex-col lg:flex-row items-center lg:space-x-4 xl:space-x-6 space-y-3 lg:space-y-0"
+              >
+                <img
+                  class="w-10 min-w-10 h-10 object-contain object-center"
+                  src="assets/images/counter_icon4.svg"
+                  alt="counter_icon1"
+                />
+                <div class="text-center lg:text-start space-y-1 lg:space-y-0">
+                  <h4
+                    class="text-white text-3xl md:text-4xl lg:text-[44px] leading-[120%] font-bold"
+                  >
+                    <span class="counterNumber" data-target="15">0</span>+
+                  </h4>
+                  <p
+                    class="text-sm lg:text-[17px] text-white leading-[120%] font-semibold uppercase"
+                  >
+                    PROJECT RUNNING
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="sectionPadding pt-20! sm:pt-30! lg:pt-40! bg-(--product-section-bg)"
+      >
+        <div class="container">
+          <div
+            class="space-y-8 sm:space-y-10 md:space-y-16 lg:space-y-18 xl:space-y-21"
+          >
+            <div class="relative z-2">
+              <h2
+                class="absolute -z-2 -top-13 sm:-top-[215%] left-1/2 -translate-x-1/2 text-center text-[50px] sm:text-[76px] md:text-[100px] lg:text-[140px] xl:text-[189px] fontHeader font-bold leading-[100%] uppercase tracking-[0.045em] text-transparent [-webkit-text-fill-color:transparent] [-webkit-text-stroke:var(--product-text-stroke-color)]"
+              >
+                product
+              </h2>
+              <h3
+                class="text-center text-3xl md:text-4xl xl:text-[42px] text-(--color-heading) font-bold leading-[120%] uppercase"
+              >
+                <span class="linear_g"> You name it, </span>
+                WE CAN DO IT
+              </h3>
+              <div
+                class="absolute -z-2 -top-9 sm:-top-12.5 md:-top-[130%] lg:-top-[99%] left-1/2 -translate-x-1/2 w-4 sm:w-6 lg:w-8 h-4 sm:h-6 lg:h-8 border border-(--border-after) rounded-full"
+              ></div>
+              <div
+                class="absolute -z-2 -top-7 sm:-top-9.75 md:-top-[102%] lg:-top-[68%] left-1/2 -translate-x-1/2 w-10 sm:w-12 md:w-16 lg:w-25 h-px bg-(--border-after) clock-rotate"
+              ></div>
+            </div>
+
+            <div class="space-y-10 xl:space-y-13">
+              <div
+                class="flex flex-col md:flex-row items-center justify-between space-y-10 md:space-y-0 md:space-x-8"
+              >
+                <div
+                  class="flex items-center justify-center md:justify-start w-full md:w-[54%]"
+                >
+                  <a
+                    href="page-website-and-mobbile-app-development.html"
+                    class="group inline-block"
+                  >
+                    <div class="relative">
+                      <div class="mr-10">
+                        <div class="w-full aspect-3/2">
+                          <img
+                            class="w-full h-full object-cover object-center bg-no-repeat"
+                            src="assets/images/product/custom-code.webp"
+                            alt="custom-code"
+                          />
+                        </div>
+                      </div>
+                      <div
+                        class="absolute bottom-5 xl:bottom-7 right-0 w-full max-w-58 lg:max-w-62 xl:max-w-77.5 min-h-38 lg:min-h-45 xl:min-h-57.5 py-6 px-7.5 bg-(--color-bg) flex items-center"
+                      >
+                        <div
+                          class="space-y-3 pl-3 flex flex-col justify-center border-l border-(--color-text-hover)"
+                        >
+                          <p
+                            class="text-sm font-bold leading-[120%] tracking-wider text-(--color-text-hover) uppercase"
+                          >
+                            Web App
+                          </p>
+                          <h4
+                            class="text-base xl:text-lg font-bold leading-[145%] tracking-wider text-(--color-heading) group-hover:text-(--color-text-hover) duration-500 uppercase"
+                          >
+                            Design and Develop Your Website – Hire Us
+                          </h4>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+
+                <div
+                  class="flex items-center justify-center md:justify-end w-full md:w-[46%]"
+                >
+                  <a
+                    href="page-website-and-mobbile-app-development.html"
+                    class="group inline-block"
+                  >
+                    <div class="relative">
+                      <div class="ml-12 lg:ml-26 xl:ml-30.25">
+                        <div class="w-full aspect-3/2">
+                          <img
+                            class="w-full h-full object-cover object-center bg-no-repeat"
+                            src="assets/images/product/apps2.webp"
+                            alt="apps2"
+                          />
+                        </div>
+                      </div>
+                      <div
+                        class="absolute top-4 xl:top-7 left-0 w-full max-w-58 lg:max-w-62 xl:max-w-77.5 min-h-38 lg:min-h-45 xl:min-h-57.5 py-6 px-7.5 bg-(--color-bg) flex items-center"
+                      >
+                        <div
+                          class="space-y-3 pl-3 flex flex-col justify-center border-l border-(--color-text-hover)"
+                        >
+                          <h6
+                            class="text-sm font-bold leading-[120%] tracking-wider text-(--color-text-hover) uppercase"
+                          >
+                            Mobile App
+                          </h6>
+                          <p
+                            class="text-base xl:text-lg font-bold leading-[145%] tracking-wider text-(--color-heading) group-hover:text-(--color-text-hover) duration-500 uppercase"
+                          >
+                            Develop Your Mobile App with Our Expert Team
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <div
+                class="flex flex-col md:flex-row items-center justify-center md:space-x-8 lg:space-x-11 xl:space-x-13.75"
+              >
+                <div class="w-full md:w-[63.7%] space-y-10 xl:space-y-13">
+                  <div
+                    class="flex flex-col sm:flex-row space-y-6 sm:space-y-0 sm:space-x-6 lg:space-x-8"
+                  >
+                    <div
+                      class="flex items-center justify-center sm:justify-start w-full sm:w-[50%]"
+                    >
+                      <a href="#" class="group inline-block">
+                        <div class="relative">
+                          <div class="mt-20 md:mt-34.75">
+                            <div class="w-full aspect-4/2 sm:aspect-3/2">
+                              <img
+                                class="w-full h-full object-cover object-center bg-no-repeat"
+                                src="assets/images/product/ecommerce3.webp"
+                                alt="ecommerce3"
+                              />
+                            </div>
+                          </div>
+
+                          <div
+                            class="absolute -top-20 md:-top-34.75 left-1/2 -translate-x-1/2 w-full max-w-58 lg:max-w-62 xl:max-w-77.5 min-h-38 lg:min-h-45 xl:min-h-57.5 py-6 px-7.5 bg-(--color-bg) flex items-center"
+                          >
+                            <div
+                              class="space-y-3 pl-3 flex flex-col justify-center border-l border-(--color-text-hover)"
+                            >
+                              <p
+                                class="text-sm font-bold leading-[120%] tracking-wider text-(--color-text-hover) uppercase"
+                              >
+                                SAAS
+                              </p>
+                              <h4
+                                class="text-base xl:text-lg font-bold leading-[145%] tracking-wider text-(--color-heading) group-hover:text-(--color-text-hover) duration-500 uppercase"
+                              >
+                                Hire Expert Frontend, Backend, and QA
+                                Professionals
+                              </h4>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+
+                    <div
+                      class="flex items-center justify-center sm:justify-start w-full sm:w-[50%]"
+                    >
+                      <a
+                        href="page-seo-services.html"
+                        class="group inline-block"
+                      >
+                        <div class="relative">
+                          <div class="mb-20 md:mb-34.75">
+                            <div class="w-full aspect-4/2 sm:aspect-3/2">
+                              <img
+                                class="w-full h-full object-cover object-center bg-no-repeat"
+                                src="assets/images/product/seo2.webp"
+                                alt="seo2"
+                              />
+                            </div>
+                          </div>
+
+                          <div
+                            class="absolute -bottom-20 md:-bottom-34.75 left-1/2 -translate-x-1/2 w-full max-w-58 lg:max-w-62 xl:max-w-77.5 min-h-38 lg:min-h-45 xl:min-h-57.5 py-6 px-7.5 bg-(--color-bg) flex items-center"
+                          >
+                            <div
+                              class="space-y-3 pl-3 flex flex-col justify-center border-l border-(--color-text-hover)"
+                            >
+                              <p
+                                class="text-sm font-bold leading-[120%] tracking-wider text-(--color-text-hover) uppercase"
+                              >
+                                SEO
+                              </p>
+                              <h4
+                                class="text-base xl:text-lg font-bold leading-[145%] tracking-wider text-(--color-heading) group-hover:text-(--color-text-hover) duration-500 uppercase"
+                              >
+                                Rank You Site
+                              </h4>
+                            </div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div
+                    class="flex items-center justify-center md:justify-start w-full"
+                  >
+                    <a
+                      href="page-ux-and-ui-design.html"
+                      class="group inline-block"
+                    >
+                      <div class="relative">
+                        <div class="mr-6 sm:mr-30 md:mr-40">
+                          <div class="w-full aspect-5/3">
+                            <img
+                              class="w-full h-full object-cover object-center bg-no-repeat"
+                              src="assets/images/product/ui-us2.webp"
+                              alt="ui-us2"
+                            />
+                          </div>
+                        </div>
+                        <div
+                          class="absolute top-1/2 -translate-y-1/2 right-0 w-full max-w-58 lg:max-w-62 xl:max-w-77.5 min-h-38 lg:min-h-45 xl:min-h-57.5 py-6 px-7.5 bg-(--color-bg) flex items-center"
+                        >
+                          <div
+                            class="space-y-3 pl-3 flex flex-col justify-center border-l border-(--color-text-hover)"
+                          >
+                            <p
+                              class="text-sm font-bold leading-[120%] tracking-wider text-(--color-text-hover) uppercase"
+                            >
+                              UI/UX
+                            </p>
+                            <h4
+                              class="text-base xl:text-lg font-bold leading-[145%] tracking-wider text-(--color-heading) group-hover:text-(--color-text-hover) duration-500 uppercase"
+                            >
+                              Create Stunning Websites and Apps with Us
+                            </h4>
+                          </div>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+
+                <div
+                  class="w-full md:w-[36.3%] flex items-center justify-center md:justify-start"
+                >
+                  <a href="#" class="group inline-block">
+                    <div class="relative">
+                      <div class="mt-16.25">
+                        <div class="w-full aspect-4/2 md:aspect-3/5">
+                          <img
+                            class="w-full h-full object-cover object-center bg-no-repeat"
+                            src="assets/images/product/software-dev-hire.webp"
+                            alt="software-dev-hire"
+                          />
+                        </div>
+                      </div>
+                      <div
+                        class="absolute -top-10 md:-top-26 lg:-top-29.25 left-1/2 -translate-x-1/2 w-full max-w-58 lg:max-w-62 xl:max-w-77.5 min-h-38 lg:min-h-45 xl:min-h-57.5 py-6 px-7.5 bg-(--color-bg) flex items-center"
+                      >
+                        <div
+                          class="space-y-3 pl-3 flex flex-col justify-center border-l border-(--color-text-hover)"
+                        >
+                          <p
+                            class="text-sm font-bold leading-[120%] tracking-wider text-(--color-text-hover) uppercase"
+                          >
+                            Custom CMS Development
+                          </p>
+                          <h4
+                            class="text-base xl:text-lg font-bold leading-[145%] tracking-wider text-(--color-heading) group-hover:text-(--color-text-hover) duration-500 uppercase"
+                          >
+                            Custom plugins and themes development
+                          </h4>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sectionPadding pt-20! sm:pt-30!">
+        <div class="container">
+          <div class="space-y-12.5">
+            <div class="relative">
+              <h2
+                class="absolute -z-2 -top-12 sm:-top-20 left-1/2 -translate-x-1/2 text-center text-[40px] sm:text-[76px] md:text-[85px] lg:text-[110px] xl:text-[142px] fontHeader font-bold leading-[100%] uppercase tracking-[0.045em] text-transparent [-webkit-text-fill-color:var(--stroke-font-color)] [-webkit-text-stroke:var(--about-text-stroke-color)]"
+              >
+                Technology
+              </h2>
+              <h3
+                class="w-full sm:w-[80%] mx-auto text-center text-3xl md:text-4xl xl:text-[42px] text-(--color-heading) font-bold leading-[120%] uppercase"
+              >
+                <span class="linear_g"> An All-in-All </span>
+                Software Development Company in Bangladesh that Transforms Ideas
+                into Technology
+              </h3>
+              <div
+                class="absolute -z-2 -top-9 sm:-top-15 md:-top-13 lg:-top-12 left-1/2 -translate-x-1/2 w-4 sm:w-6 lg:w-8 h-4 sm:h-6 lg:h-8 border border-(--border-after) rounded-full"
+              ></div>
+              <div
+                class="absolute -z-2 -top-7 sm:-top-12 md:-top-10 lg:-top-8 left-1/2 -translate-x-1/2 w-10 sm:w-12 md:w-16 lg:w-25 h-px bg-(--border-after) clock-rotate"
+              ></div>
+            </div>
+
+            <div
+              class="space-y-5 text-(--color-primary) text-sm lg:text-base font-medium leading-[160%] uppercase"
+            >
+              <p>
+                At Encoder IT Limited, our top priority is to retain the loyalty
+                of our clients. We are dedicated to developing software
+                solutions that empower businesses. In addition to website design
+                and development services, our experts are constantly innovating
+                and upgrading the latest and most advanced solutions.
+              </p>
+              <p>
+                Our main motto is to maintain the true capacity of a business by
+                leveraging advanced technology. By executing tech-savvy software
+                in your business, Encoder IT Limited ensures the sustainability
+                and growth of your company. This is why you should choose us as
+                your trusted software development partner.
+              </p>
+              <p>
+                Encoder IT Limited is trusted by numerous clients and recognized
+                as the best web development company in Bangladesh. We are
+                authorized by the ICT Ministry of Bangladesh, solidifying our
+                reputation as a leading software development company in the
+                country.
+              </p>
+              <p>
+                In the competitive IT sector, it's crucial to identify
+                trustworthy companies. Encoder IT Limited stands out with our
+                proven track record and authentic existence. We have become one
+                of the best software development companies in Bangladesh,
+                recognized by governing bodies and backed by official documents.
+              </p>
+              <p>
+                Choose Encoder IT Limited for reliable software development
+                solutions that drive business success in the ever-evolving
+                digital landscape.
+              </p>
+              <h3
+                class="mt-11 lg:mt-15 text-(--color-heading) text-xl lg:text-2xl font-bold leading-[120%]"
+              >
+                A business-friendly best website design & development company in
+                Bangladesh
+              </h3>
+              <p>
+                At Encoder IT Limited, our dedicated web development team is
+                committed to building websites with the best UI (User Interface)
+                and UX (User Experience) themes. We offer comprehensive service
+                packages that cater to the entire business cycle. Our range of
+                services includes, but is not limited to, incorporation for
+                small- and medium-sized enterprises, eCommerce website
+                development, server configuration and security, server-side
+                scripting, CMS (Content Management System) development, and
+                more.
+              </p>
+              <h3
+                class="mt-11 lg:mt-15 text-(--color-heading) text-xl lg:text-2xl font-bold leading-[120%]"
+              >
+                How Encoder IT Limited became the best leading software
+                development company in Bangladesh
+              </h3>
+              <p>
+                Not only do our assessment criteria gauge a company’s customer
+                orientation, but they also ensure the highest level of
+                satisfaction. Clients find immense delight in collaborating with
+                us, your freelance designer.
+              </p>
+              <p>
+                We strive for excellence in custom website design, from the
+                simplest web app development functions to the most sophisticated
+                eCommerce development services. Our expert web developers uphold
+                strict standards for data structures and algorithms with zero
+                compromises.
+              </p>
+              <p>
+                As companies search for the "best web developer near me", they
+                consistently opt for our services at Encoder IT Limited. This
+                preference has solidified our position among the top web
+                development companies in the industry.
+              </p>
+              <h3
+                class="mt-11 lg:mt-15 text-(--color-heading) text-xl lg:text-2xl font-bold leading-[120%]"
+              >
+                Hire Software Engineers from Our Skilled Team
+              </h3>
+              <p>
+                Alongside our impressive software development solutions, Encoder
+                IT Limited offers clients the added convenience of hiring
+                dedicated software engineers. Our team has a wealth of
+                experience in the industry and possesses a depth of knowledge in
+                a variety of programming languages and software development
+                methodologies. Our skilled engineers are ready and willing to
+                work with you to deliver top-tier software development solutions
+                that cater to your specific needs. Contact us to learn how we
+                can help your company streamline its development process with
+                our expert team of software engineers. Alongside our impressive
+                software development solutions, Encoder IT Limited offers
+                clients the added convenience of hiring dedicated software
+                engineers. Our team has a wealth of experience in the industry
+                and possesses a depth of knowledge in a variety of programming
+                languages and software development methodologies. Our skilled
+                engineers are ready and willing to work with you to deliver
+                top-tier software development solutions that cater to your
+                specific needs. Contact us to learn how we can help your company
+                streamline its development process with our expert team of
+                software engineers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="relative sectionPadding pt-20! sm:pt-30! lg:pt-40! bg-(--product-section-bg) z-2"
+      >
+        <div class="absolute top-0 left-0 w-full h-full -z-2">
+          <div
+            class="w-full h-full bg-(image:--tools-bg-img) bg-no-repeat bg-cover bg-center"
+          ></div>
+        </div>
+        <div class="container">
+          <div class="space-y-6">
+            <div class="relative z-2">
+              <h2
+                class="absolute -z-2 -top-13 sm:-top-[215%] left-1/2 -translate-x-1/2 text-center text-[50px] sm:text-[76px] md:text-[100px] lg:text-[140px] xl:text-[189px] fontHeader font-bold leading-[100%] uppercase tracking-[0.045em] text-transparent [-webkit-text-fill-color:transparent] [-webkit-text-stroke:var(--product-text-stroke-color)]"
+              >
+                Tools
+              </h2>
+              <h3
+                class="text-center text-3xl md:text-4xl xl:text-[42px] text-(--color-heading) font-bold leading-[120%] uppercase"
+              >
+                <span class="linear_g"> CAPABILITY </span>
+                AND EXPERTISE
+              </h3>
+              <div
+                class="absolute -top-9 sm:-top-12.5 md:-top-[130%] lg:-top-[99%] left-1/2 -translate-x-1/2 w-4 sm:w-6 lg:w-8 h-4 sm:h-6 lg:h-8 border border-(--border-after) rounded-full"
+              ></div>
+              <div
+                class="absolute -top-7 sm:-top-9.75 md:-top-[102%] lg:-top-[68%] left-1/2 -translate-x-1/2 w-10 sm:w-12 md:w-16 lg:w-25 h-px bg-(--border-after) clock-rotate"
+              ></div>
+            </div>
+            <div class="space-y-16 lg:space-y-20 xl:space-y-25 text-center">
+              <p
+                class="text-center text-(--color-primary) text-base font-medium leading-[120%] tracking-wider uppercase"
+              >
+                WHAT WE ARE COMFORTABLE WITH
+              </p>
+
+              <div class="relative overflow-hidden w-full">
+                <div class="autoplay_hover_pause_slider flex gap-6">
+                  <div
+                    class="shrink-0 min-w-1/3 w-1/3 sm:min-w-1/4 sm:w-1/4 lg:min-w-1/6 lg:w-1/6 xl:min-w-1/8 xl:w-1/8 h-37.5"
+                  >
+                    <img
+                      class="w-16 sm:w-20 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_tools/1.webp"
+                      alt="1"
+                    />
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/3 w-1/3 sm:min-w-1/4 sm:w-1/4 lg:min-w-1/6 lg:w-1/6 xl:min-w-1/8 xl:w-1/8 h-37.5"
+                  >
+                    <img
+                      class="w-16 sm:w-20 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_tools/2.webp"
+                      alt="1"
+                    />
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/3 w-1/3 sm:min-w-1/4 sm:w-1/4 lg:min-w-1/6 lg:w-1/6 xl:min-w-1/8 xl:w-1/8 h-37.5"
+                  >
+                    <img
+                      class="w-16 sm:w-20 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_tools/3.webp"
+                      alt="1"
+                    />
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/3 w-1/3 sm:min-w-1/4 sm:w-1/4 lg:min-w-1/6 lg:w-1/6 xl:min-w-1/8 xl:w-1/8 h-37.5"
+                  >
+                    <img
+                      class="w-16 sm:w-20 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_tools/4.webp"
+                      alt="1"
+                    />
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/3 w-1/3 sm:min-w-1/4 sm:w-1/4 lg:min-w-1/6 lg:w-1/6 xl:min-w-1/8 xl:w-1/8 h-37.5"
+                  >
+                    <img
+                      class="w-16 sm:w-20 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_tools/5.webp"
+                      alt="1"
+                    />
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/3 w-1/3 sm:min-w-1/4 sm:w-1/4 lg:min-w-1/6 lg:w-1/6 xl:min-w-1/8 xl:w-1/8 h-37.5"
+                  >
+                    <img
+                      class="w-16 sm:w-20 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_tools/6.webp"
+                      alt="1"
+                    />
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/3 w-1/3 sm:min-w-1/4 sm:w-1/4 lg:min-w-1/6 lg:w-1/6 xl:min-w-1/8 xl:w-1/8 h-37.5"
+                  >
+                    <img
+                      class="w-16 sm:w-20 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_tools/7.webp"
+                      alt="1"
+                    />
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/3 w-1/3 sm:min-w-1/4 sm:w-1/4 lg:min-w-1/6 lg:w-1/6 xl:min-w-1/8 xl:w-1/8 h-37.5"
+                  >
+                    <img
+                      class="w-16 sm:w-20 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_tools/8.webp"
+                      alt="1"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-8.75 md:space-y-16.75">
+                <h2
+                  class="text-3xl lg:text-4xl xl:text-[42px] leading-[130%] font-bold"
+                >
+                  <span class="linear_g">BUNDLE</span> YOUR POLICIES &amp; SAVE
+                </h2>
+                <a
+                  href="page-request-quote.html"
+                  class="group relative inline-block p-4 lg:p-5 w-58.75 sm:w-75.5 text-lg lg:text-xl xl:text-2xl text-white font-bold leading-[120%] uppercase cursor-pointer overflow-hidden"
+                >
+                  <span
+                    class="absolute inset-0 bg-[linear-gradient(180deg,#1faac8_0%,#195599_54.5%,#103360_100%)] transition-opacity duration-500"
+                  ></span>
+                  <span
+                    class="absolute inset-0 bg-[linear-gradient(360deg,#1faac8_0%,#195599_54.5%,#103360_100%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  ></span>
+                  <span class="relative z-10">Get a quote</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sectionPadding pt-20! sm:pt-30!">
+        <div class="container">
+          <div class="">
+            <div class="relative">
+              <h2
+                class="absolute -z-2 -top-12 sm:-top-20 left-1/2 -translate-x-1/2 text-center text-[40px] sm:text-[76px] md:text-[85px] lg:text-[110px] xl:text-[142px] fontHeader font-bold leading-[100%] uppercase tracking-[0.045em] text-transparent [-webkit-text-fill-color:var(--stroke-font-color)] [-webkit-text-stroke:var(--about-text-stroke-color)]"
+              >
+                TESTIMONIAL
+              </h2>
+              <h3
+                class="w-full sm:w-[80%] mx-auto text-center text-3xl md:text-4xl xl:text-[42px] text-(--color-heading) font-bold leading-[120%] uppercase"
+              >
+                <span class="linear_g">TRIBUTE</span>
+                TO OUR CLIENTS
+              </h3>
+              <div
+                class="absolute -z-2 -top-9 sm:-top-15 md:-top-13 lg:-top-12 left-1/2 -translate-x-1/2 w-4 sm:w-6 lg:w-8 h-4 sm:h-6 lg:h-8 border border-(--border-after) rounded-full"
+              ></div>
+              <div
+                class="absolute -z-2 -top-7 sm:-top-12 md:-top-10 lg:-top-8 left-1/2 -translate-x-1/2 w-10 sm:w-12 md:w-16 lg:w-25 h-px bg-(--border-after) clock-rotate"
+              ></div>
+            </div>
+
+            <div class="space-y-16 overflow-hidden">
+              <p
+                class="mt-5 lg:mt-7 text-center text-(--color-primary) text-base font-medium leading-[120%] tracking-wider uppercase"
+              >
+                LET US IMPRESS YOU TOO
+              </p>
+
+              <div class="-m-2.5 lg:-m-3 xl:-m-4">
+                <div
+                  class="scrollSlider js-scroll-slider scrollbarHide overflow-x-auto flex flex-nowrap items-center"
+                >
+                  <div
+                    class="slider-item shrink-0 w-[calc(100%-20px)] sm:w-[calc(50%-20px)] m-2.5 lg:m-3 lg:w-[calc(38%-32px)] xl:m-4 group py-5 lg:py-10 px-6 lg:px-9 border border-(--testimonial-border-color) space-y-9 [&.active]:bg-(--testimonial-card-bg)"
+                  >
+                    <div class="space-y-6.5">
+                      <div class="flex items-center space-x-2">
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+                      </div>
+                      <p
+                        class="text-sm lg:text-base text-(--color-primary) font-medium leading-[160%] tracking-wider uppercase line-clamp-3 group-[.active]:text-white"
+                      >
+                        I've been working with Shaf and his team on various
+                        projects over the last couple of years. It's an absolute
+                        pleasure to work with Shaf and his team. His level of
+                        communication and follow-up is unmatched compared to
+                        other freelancers I have worked with in the past here on
+                        Upwork. When working with Shaf you always know how your
+                        project is progressing, you are always getting an
+                        update. All our projects are custom website projects and
+                        there are always different types of requirements
+                        depending on the customer. This team is awesome and if
+                        you want your website done be sure to speak to them
+                        before you hire anyone else.
+                        <button
+                          class="text-sm lg:text-base font-medium leading-[160%] tracking-wider text-(--color-text-hover) uppercase"
+                        >
+                          Read more
+                        </button>
+                      </p>
+                    </div>
+
+                    <div class="flex items-center space-x-4.5">
+                      <div
+                        class="w-17.5 min-w-17.5 h-17.5 overflow-hidden rounded-full"
+                      >
+                        <img
+                          class="w-full h-full object-contain transition-all duration-300 ease-in-out group-hover:scale-110 group-hover:shadow-lg rounded-full"
+                          src="assets/images/clients/leo.webp"
+                          alt="leo"
+                        />
+                      </div>
+
+                      <div class="uppercase">
+                        <h3
+                          class="text-xl xl:text-[22px] leading-[140%] font-bold text-(--color-text-hover)"
+                        >
+                          Duke Rateau
+                        </h3>
+                        <p
+                          class="text-sm font-semibold leading-[160%] tracking-wider text-(--color-primary)"
+                        >
+                          CEO - Econosurance Inc.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    class="slider-item shrink-0 w-[calc(100%-20px)] sm:w-[calc(50%-20px)] m-2.5 lg:m-3 lg:w-[calc(38%-32px)] xl:m-4 group py-5 lg:py-10 px-6 lg:px-9 border border-(--testimonial-border-color) space-y-9 [&.active]:bg-(--testimonial-card-bg)"
+                  >
+                    <div class="space-y-6.5">
+                      <div class="flex items-center space-x-2">
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+                      </div>
+                      <p
+                        class="text-sm lg:text-base text-(--color-primary) font-medium leading-[160%] tracking-wider uppercase line-clamp-3 group-[.active]:text-white"
+                      >
+                        Very professional Team! They will deliver the best
+                        results at all times! Strongly recommended! Thanks
+                        again!
+                        <button
+                          class="text-sm lg:text-base font-medium leading-[160%] tracking-wider text-(--color-text-hover) uppercase"
+                        >
+                          Read more
+                        </button>
+                      </p>
+                    </div>
+
+                    <div class="flex items-center space-x-4.5">
+                      <div
+                        class="w-17.5 min-w-17.5 h-17.5 overflow-hidden rounded-full"
+                      >
+                        <img
+                          class="w-full h-full object-contain transition-all duration-300 ease-in-out group-hover:scale-110 group-hover:shadow-lg rounded-full"
+                          src="assets/images/clients/batry.webp"
+                          alt="batry"
+                        />
+                      </div>
+
+                      <div class="uppercase">
+                        <h3
+                          class="text-xl xl:text-[22px] leading-[140%] font-bold text-(--color-text-hover)"
+                        >
+                          Batyr H.
+                        </h3>
+                        <p
+                          class="text-sm font-semibold leading-[160%] tracking-wider text-(--color-primary)"
+                        >
+                          CEO, Founder - Elipbiy LTD
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    class="slider-item shrink-0 w-[calc(100%-20px)] sm:w-[calc(50%-20px)] m-2.5 lg:m-3 lg:w-[calc(38%-32px)] xl:m-4 group py-5 lg:py-10 px-6 lg:px-9 border border-(--testimonial-border-color) space-y-9 [&.active]:bg-(--testimonial-card-bg)"
+                  >
+                    <div class="space-y-6.5">
+                      <div class="flex items-center space-x-2">
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+                      </div>
+                      <p
+                        class="text-sm lg:text-base text-(--color-primary) font-medium leading-[160%] tracking-wider uppercase line-clamp-3 group-[.active]:text-white"
+                      >
+                        Great people with a great sense of creativity who worked
+                        closely with me to produce something quite remarkable.
+                        YOU need to engage with Encoder IT. Feel free to contact
+                        me if you think I can elaborate further. For sure, I
+                        will be working with Encoder IT again in the future
+                        projects and, believe me, it will be a refreshing
+                        pleasure. Thank you once again for the amazing project
+                        delivery. All the very best!
+
+                        <button
+                          class="text-sm lg:text-base font-medium leading-[160%] tracking-wider text-(--color-text-hover) uppercase"
+                        >
+                          Read more
+                        </button>
+                      </p>
+                    </div>
+
+                    <div class="flex items-center space-x-4.5">
+                      <div
+                        class="w-17.5 min-w-17.5 h-17.5 overflow-hidden rounded-full"
+                      >
+                        <img
+                          class="w-full h-full object-contain transition-all duration-300 ease-in-out group-hover:scale-110 group-hover:shadow-lg rounded-full"
+                          src="assets/images/clients/author_img.webp"
+                          alt="author_img"
+                        />
+                      </div>
+
+                      <div class="uppercase">
+                        <h3
+                          class="text-xl xl:text-[22px] leading-[140%] font-bold text-(--color-text-hover)"
+                        >
+                          Mohammed Zubair
+                        </h3>
+                        <p
+                          class="text-sm font-semibold leading-[160%] tracking-wider text-(--color-primary)"
+                        >
+                          Owner - IT Farm, Saudi
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    class="slider-item shrink-0 w-[calc(100%-20px)] sm:w-[calc(50%-20px)] m-2.5 lg:m-3 lg:w-[calc(38%-32px)] xl:m-4 group py-5 lg:py-10 px-6 lg:px-9 border border-(--testimonial-border-color) space-y-9 [&.active]:bg-(--testimonial-card-bg)"
+                  >
+                    <div class="space-y-6.5">
+                      <div class="flex items-center space-x-2">
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+
+                        <svg
+                          class="starSolid w-4 min-w-4 h-4 bg-center bg-contain object-contain"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 576 512"
+                        >
+                          <path
+                            d="M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z"
+                          />
+                        </svg>
+                      </div>
+                      <p
+                        class="text-sm lg:text-base text-(--color-primary) font-medium leading-[160%] tracking-wider uppercase line-clamp-3 group-[.active]:text-white"
+                      >
+                        I have been using Encoder IT Limited services for over
+                        five years. Encoder Team Is the ultimate professional,
+                        they are understanding, reasonable, and easy to work
+                        with. I highly recommend Encoder IT Limited for any web
+                        development project.
+                        <button
+                          class="text-sm lg:text-base font-medium leading-[160%] tracking-wider text-(--color-text-hover) uppercase"
+                        >
+                          Read more
+                        </button>
+                      </p>
+                    </div>
+
+                    <div class="flex items-center space-x-4.5">
+                      <div
+                        class="w-17.5 min-w-17.5 h-17.5 overflow-hidden rounded-full"
+                      >
+                        <img
+                          class="w-full h-full object-contain transition-all duration-300 ease-in-out group-hover:scale-110 group-hover:shadow-lg rounded-full"
+                          src="assets/images/clients/duke.webp"
+                          alt="duke"
+                        />
+                      </div>
+
+                      <div class="uppercase">
+                        <h3
+                          class="text-xl xl:text-[22px] leading-[140%] font-bold text-(--color-text-hover)"
+                        >
+                          Duke Rateau
+                        </h3>
+                        <p
+                          class="text-sm font-semibold leading-[160%] tracking-wider text-(--color-primary)"
+                        >
+                          CEO - Econosurance Inc.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="relative sectionPadding pt-20! sm:pt-30! bg-(--product-section-bg) -z-0"
+      >
+        <div class="container">
+          <div class="">
+            <div class="relative">
+              <h2
+                class="absolute -z-2 -top-12 sm:-top-20 left-1/2 -translate-x-1/2 text-center text-[40px] sm:text-[76px] md:text-[85px] lg:text-[110px] xl:text-[142px] fontHeader font-bold leading-[100%] uppercase tracking-[0.045em] text-transparent [-webkit-text-fill-color:transparent] [-webkit-text-stroke:var(--product-text-stroke-color)]"
+              >
+                PARTNERS
+              </h2>
+              <h3
+                class="w-full sm:w-[80%] mx-auto text-center text-3xl md:text-4xl xl:text-[42px] text-(--color-heading) font-bold leading-[120%] uppercase"
+              >
+                <span class="linear_g">OUR</span>
+                PARTNERS
+              </h3>
+              <div
+                class="absolute -z-2 -top-9 sm:-top-15 md:-top-13 lg:-top-12 left-1/2 -translate-x-1/2 w-4 sm:w-6 lg:w-8 h-4 sm:h-6 lg:h-8 border border-(--border-after) rounded-full"
+              ></div>
+              <div
+                class="absolute -z-2 -top-7 sm:-top-12 md:-top-10 lg:-top-8 left-1/2 -translate-x-1/2 w-10 sm:w-12 md:w-16 lg:w-25 h-px bg-(--border-after) clock-rotate"
+              ></div>
+            </div>
+
+            <div class="space-y-16">
+              <p
+                class="mt-5 lg:mt-7 text-center text-(--color-primary) text-base font-medium leading-[120%] tracking-wider uppercase"
+              >
+                FIND OUR ASSOCIATIONS
+              </p>
+
+              <div class="relative overflow-hidden w-full">
+                <div class="autoplay_hover_pause_slider flex gap-6">
+                  <div
+                    class="shrink-0 min-w-1/2 w-1/2 sm:min-w-1/3 sm:w-1/3 lg:min-w-1/4 lg:w-1/4 xl:min-w-1/6 xl:w-1/6 h-37.5 bg-(--partners-img-item-bg)"
+                  >
+                    <img
+                      class="w-30 sm:w-40 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_parent/1.webp"
+                      alt="1"
+                    />
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/2 w-1/2 sm:min-w-1/3 sm:w-1/3 lg:min-w-1/4 lg:w-1/4 xl:min-w-1/6 xl:w-1/6 h-37.5 bg-(--partners-img-item-bg)"
+                  >
+                    <div
+                      class="w-30 sm:w-40 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center bg-(image:--partners-bg-img2)"
+                    ></div>
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/2 w-1/2 sm:min-w-1/3 sm:w-1/3 lg:min-w-1/4 lg:w-1/4 xl:min-w-1/6 xl:w-1/6 h-37.5 bg-(--partners-img-item-bg)"
+                  >
+                    <img
+                      class="w-30 sm:w-40 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_parent/3.webp"
+                      alt="3"
+                    />
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/2 w-1/2 sm:min-w-1/3 sm:w-1/3 lg:min-w-1/4 lg:w-1/4 xl:min-w-1/6 xl:w-1/6 h-37.5 bg-(--partners-img-item-bg)"
+                  >
+                    <div
+                      class="w-30 sm:w-40 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center bg-(image:--partners-bg-img4)"
+                    ></div>
+                  </div>
+
+                  <div
+                    class="shrink-0 min-w-1/2 w-1/2 sm:min-w-1/3 sm:w-1/3 lg:min-w-1/4 lg:w-1/4 xl:min-w-1/6 xl:w-1/6 h-37.5 bg-(--partners-img-item-bg)"
+                  >
+                    <img
+                      class="w-30 sm:w-40 mx-auto h-full bg-no-repeat bg-contain object-contain bg-center"
+                      src="assets/images/slider_parent/5.webp"
+                      alt="5"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="relative sectionPadding pb-0!">
+      <div class="absolute top-0 left-0 w-full h-full -z-2">
+        <div
+          class="w-full h-full bg-(image:--footer-bg-img) bg-no-repeat bg-cover bg-center"
+        ></div>
+      </div>
+      <div class="container">
+        <div class="">
+          <div
+            class="pb-13 lg:pb-14.5 flex justify-between items-center space-x-4"
+          >
+            <div class="">
+              <a class="flex max-w-52.5 sm:w-52.5" href="index.html">
+                <img
+                  class="w-full h-full object-cover object-center"
+                  src="assets/images/encoderit_logo.webp"
+                  alt="encoderit_logo"
+                />
+              </a>
+            </div>
+
+            <div
+              class="flex justify-center items-center space-x-3 lg:space-x-5"
+            >
+              <a
+                href="https://www.facebook.com/EncoderITLtd"
+                target="_blank"
+                class="bgIcon w-9 h-9 lg:w-10 lg:h-10 flex justify-center items-center bg-(--color-text-hover) hover:bg-(--color-bg) border border-(--color-text-hover) duration-500 rounded-full"
+              >
+                <svg
+                  class="w-4 h-4 min-w-4 lg:w-5 lg:h-5 lg:min-w-5"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 320 512"
+                >
+                  <path
+                    d="M80 299.3l0 212.7 116 0 0-212.7 86.5 0 18-97.8-104.5 0 0-34.6c0-51.7 20.3-71.5 72.7-71.5 16.3 0 29.4 .4 37 1.2l0-88.7C291.4 4 256.4 0 236.2 0 129.3 0 80 50.5 80 159.4l0 42.1-66 0 0 97.8 66 0z"
+                  />
+                </svg>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/company/encoder-it"
+                target="_blank"
+                class="bgIcon w-9 h-9 lg:w-10 lg:h-10 flex justify-center items-center bg-(--color-text-hover) hover:bg-(--color-bg) border border-(--color-text-hover) duration-500 rounded-full"
+              >
+                <svg
+                  class="w-4 h-4 min-w-4 lg:w-5 lg:h-5 lg:min-w-5"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 448 512"
+                >
+                  <path
+                    d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"
+                  />
+                </svg>
+              </a>
+
+              <a
+                href="https://www.youtube.com/@encoderitlimited4788"
+                target="_blank"
+                class="bgIcon w-9 h-9 lg:w-10 lg:h-10 flex justify-center items-center bg-(--color-text-hover) hover:bg-(--color-bg) border border-(--color-text-hover) duration-500 rounded-full"
+              >
+                <svg
+                  class="w-4 h-4 min-w-4 lg:w-5 lg:h-5 lg:min-w-5"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 576 512"
+                >
+                  <path
+                    d="M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row justify-between border-y border-(--border-footer) text-(--footer-text-color)"
+          >
+            <div
+              class="py-14 lg:py-25 w-full md:w-[50%] border-b md:border-b-0 md:border-r border-(--border-footer) rounded-b-[10px] md:rounded-r-[10px] space-y-9"
+            >
+              <h2
+                class="w-full md:max-w-104 text-[32px] md:text-[36px] 2xl:text-[54px] font-bold leading-[120%] text-(--white-dark-color)"
+              >
+                Have an idea Tell us about it
+              </h2>
+              <div
+                class="flex flex-col lg:flex-row lg:items-center space-y-3.5 lg:space-y-0 lg:space-x-11"
+              >
+                <div class="">
+                  <a
+                    href="mailto:info@encoderit.com"
+                    class="flex items-center space-x-3.5 hover:text-(--color-text-hover) duration-500"
+                  >
+                    <svg
+                      class="pacificBlue w-5 h-5 min-w-5 object-contain object-center"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 512 512"
+                    >
+                      <path
+                        d="M61.4 64C27.5 64 0 91.5 0 125.4 0 126.3 0 127.1 .1 128L0 128 0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-256-.1 0c0-.9 .1-1.7 .1-2.6 0-33.9-27.5-61.4-61.4-61.4L61.4 64zM464 192.3L464 384c0 8.8-7.2 16-16 16L64 400c-8.8 0-16-7.2-16-16l0-191.7 154.8 117.4c31.4 23.9 74.9 23.9 106.4 0L464 192.3zM48 125.4C48 118 54 112 61.4 112l389.2 0c7.4 0 13.4 6 13.4 13.4 0 4.2-2 8.2-5.3 10.7L280.2 271.5c-14.3 10.8-34.1 10.8-48.4 0L53.3 136.1c-3.3-2.5-5.3-6.5-5.3-10.7z"
+                      />
+                    </svg>
+                    <p class="text-lg leading-[120%] font-medium duration-500">
+                      info@encoderit.com
+                    </p>
+                  </a>
+                </div>
+
+                <div class="">
+                  <a
+                    href="tel:+8801913920240"
+                    class="flex items-center space-x-3.5 hover:text-(--color-text-hover) duration-500"
+                  >
+                    <svg
+                      class="pacificBlue w-5 h-5 min-w-5 object-contain object-center"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 512 512"
+                    >
+                      <path
+                        d="M160.2 25C152.3 6.1 131.7-3.9 112.1 1.4l-5.5 1.5c-64.6 17.6-119.8 80.2-103.7 156.4 37.1 175 174.8 312.7 349.8 349.8 76.3 16.2 138.8-39.1 156.4-103.7l1.5-5.5c5.4-19.7-4.7-40.3-23.5-48.1l-97.3-40.5c-16.5-6.9-35.6-2.1-47 11.8l-38.6 47.2C233.9 335.4 177.3 277 144.8 205.3L189 169.3c13.9-11.3 18.6-30.4 11.8-47L160.2 25z"
+                      />
+                    </svg>
+                    <p class="text-lg leading-[120%] font-medium duration-500">
+                      +8801913920240
+                    </p>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="py-14 lg:py-25 w-full md:w-[50%]">
+              <div class="md:ml-[10.8%] space-y-9">
+                <h3
+                  class="text-xl md:text-[22px] lg:text-2xl leading-[120%] font-extrabold text-(--white-dark-color)"
+                >
+                  Quick Links
+                </h3>
+                <div class="w-full flex text-base leading-[120%] font-normal">
+                  <ul class="w-80 space-y-4.5">
+                    <li>
+                      <a
+                        href="index.html"
+                        class="hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                        >Home</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="page-service.html"
+                        class="hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                        >Our Services</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="page-about-us.html"
+                        class="hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                        >About us</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="page-contact.html"
+                        class="hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                        >Contact Us</a
+                      >
+                    </li>
+                  </ul>
+                  <ul class="w-full space-y-4.5">
+                    <li>
+                      <a
+                        href="page-website-and-mobbile-app-development.html"
+                        class="hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                        >Web and Mobile Development</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="page-seo-services.html"
+                        class="hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                        >SEO Services</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="page-ux-and-ui-design.html"
+                        class="hover:text-(--color-text-hover) duration-500 [&.active]:text-(--color-text-hover)"
+                        >UX(UI) Design</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p
+            class="py-6 text-center text-base leading-[120%] font-medium text-(--text-copyright)"
+          >
+            Copyright © 2025 Encoder IT Limited
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="./node_modules/flowbite/dist/flowbite.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
